@@ -1,0 +1,16 @@
+PODS:
+  - LTValidation (1.0.0)
+
+DEPENDENCIES:
+  - LTValidation (from `../LTValidation`)
+
+EXTERNAL SOURCES:
+  LTValidation:
+    :path: "../LTValidation"
+
+SPEC CHECKSUMS:
+  LTValidation: d3544f0acff5e7498cd423086e428bedc779b7c5
+
+PODFILE CHECKSUM: a486c2229ec9dee8f62fc3c9ab2e74f9b4d1157b
+
+COCOAPODS: 1.16.2

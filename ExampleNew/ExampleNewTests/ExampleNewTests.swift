@@ -1,14 +1,14 @@
 //
-//  LTValidationTests.swift
-//  LTValidationTests
+//  ExampleNewTests.swift
+//  ExampleNewTests
 //
 //  Created by SBIEPAY on 18/12/25.
 //
 
 import XCTest
-@testable import LTValidation
+@testable import ExampleNew
 
-final class LTValidationTests: XCTestCase {
+final class ExampleNewTests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

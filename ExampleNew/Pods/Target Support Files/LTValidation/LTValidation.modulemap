@@ -1,0 +1,6 @@
+framework module LTValidation {
+  umbrella header "LTValidation-umbrella.h"
+
+  export *
+  module * { export * }
+}
